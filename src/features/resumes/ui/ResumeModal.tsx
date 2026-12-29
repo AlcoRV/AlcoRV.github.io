@@ -64,7 +64,7 @@ export function ResumeModal({ resume, onClose }: ResumeModalProps) {
       onClick={(event) => {
         if (event.target === event.currentTarget) onClose();
       }}
-      className="m-auto max-h-[min(900px,calc(100dvh-40px))] w-[min(920px,calc(100%-32px))] overflow-hidden rounded-[26px] border border-white/16 bg-[#0b1428] p-0 text-ink shadow-[0_40px_120px_rgba(0,0,0,.7)] backdrop:bg-[#02060f]/80 backdrop:backdrop-blur-[6px] open:flex open:flex-col max-[680px]:m-0 max-[680px]:h-dvh max-[680px]:max-h-none max-[680px]:w-screen max-[680px]:max-w-none max-[680px]:rounded-none max-[680px]:border-0"
+      className="m-auto max-h-[min(900px,calc(100dvh-40px))] w-[min(920px,calc(100%-32px))] overflow-hidden rounded-[26px] border border-white/16 bg-[#0b1428] p-0 text-ink shadow-[0_40px_120px_rgba(0,0,0,.7)] backdrop:bg-[#02060f]/85 open:flex open:flex-col max-[680px]:m-0 max-[680px]:h-dvh max-[680px]:max-h-none max-[680px]:w-screen max-[680px]:max-w-none max-[680px]:rounded-none max-[680px]:border-0"
       style={resumeAccentStyle(resume.id)}
     >
       <span
@@ -103,7 +103,7 @@ export function ResumeModal({ resume, onClose }: ResumeModalProps) {
         </div>
       </header>
 
-      <div className="min-h-0 flex-1 overflow-y-auto px-7 py-6 max-[680px]:px-4.5 max-[680px]:py-5">
+      <div className="min-h-0 flex-1 [transform:translateZ(0)] overflow-y-auto px-7 py-6 will-change-transform max-[680px]:px-4.5 max-[680px]:py-5">
         <section aria-label="Профиль">
           <p className="m-0 text-[.95rem] leading-[1.65] text-[#c3cee4]">
             <strong className="font-bold text-white">

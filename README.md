@@ -1,6 +1,6 @@
 # alcorv.github.io
 
-Сайт-визитка и портфолио Александра Коршунова: [alkorv.github.io](https://alkorv.github.io/).
+Сайт-визитка и портфолио Александра Коршунова: [alcorv.github.io](https://alcorv.github.io/).
 
 **Стек:** Vite 8 · React 19 · TypeScript 5.9 (strict) · Tailwind CSS 4 · ESLint 9 (flat) · Prettier 3 · pnpm.
 
@@ -62,4 +62,4 @@ Push в `main` → GitHub Actions (`.github/workflows/deploy.yml`): `pnpm instal
 
 ## Заметки
 
-- Все ссылки на PDF и картинки абсолютные (`/resume/...`, `/assets/...`) — сайт живёт в корне `alkorv.github.io`.
+- Все ссылки на PDF и картинки абсолютные (`/resume/...`, `/assets/...`) — сайт живёт в корне `alcorv.github.io`.
