@@ -1,0 +1,224 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Закат над северным озером: горы, сосны и отражение солнца в воде">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#06122b"/>
+      <stop offset=".22" stop-color="#18264f"/>
+      <stop offset=".43" stop-color="#40376f"/>
+      <stop offset=".60" stop-color="#7f4a7c"/>
+      <stop offset=".74" stop-color="#c9677a"/>
+      <stop offset=".86" stop-color="#ef9468"/>
+      <stop offset=".95" stop-color="#f7b874"/>
+      <stop offset="1" stop-color="#f9cd8b"/>
+    </linearGradient>
+
+    <radialGradient id="sunGlow" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#fff2c4" stop-opacity=".95"/>
+      <stop offset=".28" stop-color="#ffd07e" stop-opacity=".55"/>
+      <stop offset=".58" stop-color="#ff9a6c" stop-opacity=".22"/>
+      <stop offset="1" stop-color="#ff8a66" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="sunDisc" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#fffbe6"/>
+      <stop offset=".55" stop-color="#ffe4a4"/>
+      <stop offset="1" stop-color="#ffb66f"/>
+    </radialGradient>
+
+    <linearGradient id="farMt" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#8a689d"/>
+      <stop offset="1" stop-color="#58497f"/>
+    </linearGradient>
+
+    <linearGradient id="midMtLeft" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#5f4f8a"/>
+      <stop offset="1" stop-color="#383361"/>
+    </linearGradient>
+
+    <linearGradient id="midMtRight" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#54467f"/>
+      <stop offset="1" stop-color="#322e5a"/>
+    </linearGradient>
+
+    <linearGradient id="lake" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f3a27d"/>
+      <stop offset=".1" stop-color="#d67f85"/>
+      <stop offset=".26" stop-color="#935d8a"/>
+      <stop offset=".46" stop-color="#4d437c"/>
+      <stop offset=".72" stop-color="#243366"/>
+      <stop offset="1" stop-color="#0b1838"/>
+    </linearGradient>
+
+    <linearGradient id="sunReflect" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffe0a6" stop-opacity=".55"/>
+      <stop offset=".5" stop-color="#ffb27a" stop-opacity=".2"/>
+      <stop offset="1" stop-color="#ffb27a" stop-opacity="0"/>
+    </linearGradient>
+
+    <linearGradient id="pineAmber" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffe28c"/>
+      <stop offset=".45" stop-color="#ffb050"/>
+      <stop offset="1" stop-color="#e8734f"/>
+    </linearGradient>
+
+    <linearGradient id="pineEmber" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffc06a"/>
+      <stop offset=".5" stop-color="#f18352"/>
+      <stop offset="1" stop-color="#c85463"/>
+    </linearGradient>
+
+    <linearGradient id="pineRose" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#d68b8f"/>
+      <stop offset=".5" stop-color="#9a5d8f"/>
+      <stop offset="1" stop-color="#5a447e"/>
+    </linearGradient>
+
+    <linearGradient id="hillWarm" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#e89664"/>
+      <stop offset="1" stop-color="#5d3f6d"/>
+    </linearGradient>
+
+    <linearGradient id="hillDark" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2c2c5c"/>
+      <stop offset="1" stop-color="#0b1733"/>
+    </linearGradient>
+
+    <linearGradient id="cloudGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#ffd7c2"/>
+    </linearGradient>
+
+    <filter id="softBlur" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="16"/>
+    </filter>
+
+    <!-- Стилизованная сосна; используется через <use> -->
+    <symbol id="pine" viewBox="0 0 80 168" overflow="visible">
+      <path d="M40 0 L27 28 L35 28 L18 60 L29 60 L8 100 L23 100 L0 146 L32 146 L32 168 L48 168 L48 146 L80 146 L57 100 L72 100 L51 60 L62 60 L45 28 L53 28 Z"/>
+    </symbol>
+
+    <!-- Стилизованное облако -->
+    <symbol id="cloud" viewBox="0 0 148 38" overflow="visible">
+      <path d="M0 30 C8 20 22 18 32 24 C38 8 62 4 76 16 C90 6 112 10 118 24 C132 20 146 26 148 34 L148 38 L0 38 Z"/>
+    </symbol>
+  </defs>
+
+  <!-- Небо -->
+  <rect x="0" y="0" width="1440" height="640" fill="url(#sky)"/>
+
+  <!-- Звёзды -->
+  <g fill="#ffffff">
+    <circle cx="64" cy="58" r="1.3" opacity=".7"/>
+    <circle cx="148" cy="112" r=".9" opacity=".5"/>
+    <circle cx="236" cy="46" r="1.6" opacity=".65"/>
+    <circle cx="318" cy="148" r="1" opacity=".45"/>
+    <circle cx="392" cy="72" r="1.2" opacity=".6"/>
+    <circle cx="470" cy="132" r=".8" opacity=".45"/>
+    <circle cx="536" cy="52" r="1.4" opacity=".6"/>
+    <circle cx="612" cy="98" r=".9" opacity=".5"/>
+    <circle cx="688" cy="40" r="1.1" opacity=".55"/>
+    <circle cx="764" cy="118" r=".9" opacity=".4"/>
+    <circle cx="842" cy="58" r="1.5" opacity=".6"/>
+    <circle cx="918" cy="138" r="1" opacity=".45"/>
+    <circle cx="982" cy="44" r="1.2" opacity=".6"/>
+    <circle cx="1058" cy="106" r=".9" opacity=".5"/>
+    <circle cx="1142" cy="56" r="1.5" opacity=".65"/>
+    <circle cx="1218" cy="142" r="1" opacity=".45"/>
+    <circle cx="1296" cy="74" r="1.2" opacity=".6"/>
+    <circle cx="1372" cy="128" r="1" opacity=".5"/>
+    <circle cx="1402" cy="42" r="1.4" opacity=".6"/>
+    <circle cx="86" cy="204" r=".9" opacity=".4"/>
+    <circle cx="410" cy="212" r=".8" opacity=".35"/>
+    <circle cx="1005" cy="212" r=".8" opacity=".35"/>
+    <circle cx="1330" cy="206" r=".9" opacity=".4"/>
+  </g>
+
+  <!-- Солнце: ореол и диск -->
+  <circle cx="720" cy="540" r="360" fill="url(#sunGlow)"/>
+  <circle cx="720" cy="540" r="72" fill="url(#sunDisc)"/>
+
+  <!-- Дальний хребет -->
+  <path d="M0 640 L0 540 C 62 514 118 486 176 462 C 228 440 272 402 326 386 C 364 374 396 398 432 428 C 482 470 526 476 584 498 C 644 520 700 540 760 548 C 828 556 878 520 928 492 C 978 462 1020 432 1080 440 C 1130 447 1180 476 1240 488 C 1300 500 1362 480 1440 506 L1440 640 Z" fill="url(#farMt)" opacity=".92"/>
+
+  <!-- Облака -->
+  <g fill="url(#cloudGrad)">
+    <use href="#cloud" x="112" y="128" width="200" height="51" opacity=".30"/>
+    <use href="#cloud" x="1010" y="150" width="170" height="44" opacity=".26"/>
+    <use href="#cloud" x="1120" y="268" width="252" height="65" opacity=".22"/>
+    <use href="#cloud" x="58" y="296" width="222" height="57" opacity=".20"/>
+    <use href="#cloud" x="238" y="96" width="126" height="32" opacity=".22"/>
+    <use href="#cloud" x="874" y="264" width="140" height="36" opacity=".24"/>
+  </g>
+
+  <!-- Средние горы -->
+  <path d="M-40 666 L-40 524 C 40 476 110 424 170 374 C 212 340 252 330 292 346 C 352 370 402 422 460 466 C 520 510 572 540 642 562 L642 666 Z" fill="url(#midMtLeft)"/>
+  <path d="M292 346 C 352 370 402 422 460 466 C 520 510 572 540 642 562" fill="none" stroke="#ffb58d" stroke-width="2.5" opacity=".28" stroke-linecap="round"/>
+
+  <path d="M1440 666 L1440 484 C 1380 472 1320 452 1270 442 C 1220 432 1180 434 1140 454 C 1090 480 1040 512 980 542 C 930 566 880 580 820 590 L820 666 Z" fill="url(#midMtRight)"/>
+  <path d="M1270 442 C 1220 432 1180 434 1140 454 C 1090 480 1040 512 980 542" fill="none" stroke="#ffab8f" stroke-width="2.5" opacity=".22" stroke-linecap="round"/>
+
+  <!-- Озеро -->
+  <rect x="0" y="598" width="1440" height="302" fill="url(#lake)"/>
+  <rect x="0" y="597" width="1440" height="2" fill="#ffd7a3" opacity=".35"/>
+
+  <!-- Дорожка от солнца и блики на воде -->
+  <ellipse cx="720" cy="690" rx="46" ry="96" fill="url(#sunReflect)" filter="url(#softBlur)"/>
+  <g fill="#ffd2a6">
+    <ellipse cx="720" cy="616" rx="250" ry="5" opacity=".34"/>
+    <ellipse cx="690" cy="640" rx="160" ry="3.6" opacity=".28"/>
+    <ellipse cx="756" cy="668" rx="250" ry="4.4" opacity=".22"/>
+    <ellipse cx="652" cy="706" rx="140" ry="3.2" opacity=".2"/>
+    <ellipse cx="816" cy="746" rx="220" ry="3.6" opacity=".14"/>
+    <ellipse cx="548" cy="790" rx="170" ry="3.4" opacity=".12"/>
+    <ellipse cx="732" cy="840" rx="260" ry="4" opacity=".09"/>
+  </g>
+  <g fill="#b9caff">
+    <ellipse cx="300" cy="752" rx="170" ry="3" opacity=".12"/>
+    <ellipse cx="1150" cy="706" rx="180" ry="3.2" opacity=".1"/>
+    <ellipse cx="1010" cy="826" rx="230" ry="3.6" opacity=".09"/>
+    <ellipse cx="170" cy="846" rx="150" ry="3.2" opacity=".08"/>
+  </g>
+
+  <!-- Берега -->
+  <path d="M0 900 L0 704 C 88 692 178 712 258 760 C 318 798 360 848 392 900 Z" fill="#0c1733"/>
+  <path d="M1440 900 L1440 694 C 1340 694 1242 722 1152 770 C 1082 810 1030 860 1000 900 Z" fill="#0c1733"/>
+
+  <!-- Сосны: дальний план -->
+  <g opacity=".85">
+    <use href="#pine" x="10" y="592" width="86" height="181" fill="url(#pineRose)"/>
+    <use href="#pine" x="126" y="566" width="100" height="210" fill="url(#pineRose)"/>
+    <use href="#pine" x="292" y="556" width="96" height="202" fill="url(#pineRose)"/>
+    <use href="#pine" x="368" y="584" width="80" height="168" fill="url(#pineRose)" opacity=".8"/>
+    <use href="#pine" x="1066" y="580" width="88" height="185" fill="url(#pineRose)" opacity=".8"/>
+    <use href="#pine" x="1146" y="560" width="102" height="214" fill="url(#pineRose)"/>
+    <use href="#pine" x="1284" y="552" width="100" height="210" fill="url(#pineRose)"/>
+    <use href="#pine" x="1352" y="578" width="94" height="197" fill="url(#pineRose)"/>
+  </g>
+
+  <!-- Сосны: средний план -->
+  <use href="#pine" x="-18" y="572" width="110" height="231" fill="url(#pineEmber)"/>
+  <use href="#pine" x="64" y="542" width="126" height="265" fill="url(#pineAmber)"/>
+  <use href="#pine" x="152" y="582" width="104" height="219" fill="url(#pineEmber)"/>
+  <use href="#pine" x="226" y="552" width="120" height="252" fill="url(#pineAmber)"/>
+  <use href="#pine" x="314" y="580" width="98" height="206" fill="url(#pineEmber)"/>
+
+  <use href="#pine" x="1044" y="584" width="96" height="202" fill="url(#pineEmber)"/>
+  <use href="#pine" x="1112" y="556" width="116" height="244" fill="url(#pineAmber)"/>
+  <use href="#pine" x="1200" y="582" width="102" height="214" fill="url(#pineEmber)"/>
+  <use href="#pine" x="1270" y="548" width="126" height="265" fill="url(#pineAmber)"/>
+  <use href="#pine" x="1362" y="578" width="102" height="214" fill="url(#pineEmber)"/>
+
+  <!-- Холмы у подножия: тёплые дальние и тёмные передние -->
+  <g>
+    <path d="M-40 852 C 30 820 120 806 212 820 C 280 830 344 852 402 878 L402 900 L-40 900 Z" fill="url(#hillWarm)"/>
+    <path d="M-40 880 C 40 850 128 838 216 852 C 292 864 352 882 412 900 L-40 900 Z" fill="url(#hillDark)"/>
+
+    <path d="M1480 846 C 1390 816 1288 806 1180 822 C 1100 834 1032 858 970 884 L970 900 L1480 900 Z" fill="url(#hillWarm)"/>
+    <path d="M1480 882 C 1390 852 1282 842 1176 856 C 1104 866 1034 884 972 900 L1480 900 Z" fill="url(#hillDark)"/>
+  </g>
+
+  <!-- Сосны: передний план (обрамление) -->
+  <use href="#pine" x="-54" y="582" width="146" height="307" fill="url(#pineEmber)"/>
+  <use href="#pine" x="52" y="618" width="112" height="235" fill="url(#pineAmber)"/>
+  <use href="#pine" x="1258" y="606" width="118" height="248" fill="url(#pineAmber)"/>
+  <use href="#pine" x="1352" y="574" width="150" height="315" fill="url(#pineEmber)"/>
+</svg>
