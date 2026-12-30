@@ -1,6 +1,6 @@
 # alcorv.github.io
 
-Сайт-визитка и портфолио Александра Коршунова: [alcorv.github.io](https://alcorv.github.io/).
+Сайт-визитка: [alcorv.github.io](https://alcorv.github.io/).
 
 **Стек:** Vite 8 · React 19 · TypeScript 5.9 (strict) · Tailwind CSS 4 · ESLint 9 (flat) · Prettier 3 · pnpm.
 
